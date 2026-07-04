@@ -229,34 +229,6 @@ Potential extensions include
 
 ---
 
-## Repository Structure
-
-```
-8-bit-ALU-DESIGN-USING-VERILOG-HDL
-│
-├── src/
-│   ├── alu.v
-│   ├── arithmetic_unit.v
-│   ├── logic_unit.v
-│   ├── shift_unit.v
-│   ├── predictor.v
-│   └── flags.v
-│
-├── testbench/
-│   └── alu_tb.v
-│
-├── simulation/
-│   ├── waveform.png
-│   └── simulation_results.png
-│
-├── docs/
-│   └── Project_Report.pdf
-│
-└── README.md
-```
-
----
-
 ## Applications
 
 - Processor Design
